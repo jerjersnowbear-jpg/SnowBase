@@ -1,0 +1,21 @@
+test_backup (test_snowbase.Integration.test_backup) ... ok
+test_browser_origin (test_snowbase.Integration.test_browser_origin) ... ok
+test_concurrent_http (test_snowbase.Integration.test_concurrent_http) ... ok
+test_cross_device (test_snowbase.Integration.test_cross_device) ... ok
+test_pages (test_snowbase.Integration.test_pages) ... ok
+test_projects_and_versions (test_snowbase.Integration.test_projects_and_versions) ... ok
+test_rotate_and_admin (test_snowbase.Integration.test_rotate_and_admin) ... ok
+test_cancel_releases_slot (edf.test_server.TestDining.test_cancel_releases_slot) ... ok
+test_individual_orders_persist (edf.test_server.TestDining.test_individual_orders_persist) ... ok
+test_invalid_email_and_duplicate_slot (edf.test_server.TestDining.test_invalid_email_and_duplicate_slot) ... ok
+test_invalid_meal_is_atomic (edf.test_server.TestDining.test_invalid_meal_is_atomic) ... ok
+test_missing_beverage_is_atomic (edf.test_server.TestDining.test_missing_beverage_is_atomic) ... ok
+test_same_recipient (edf.test_server.TestDining.test_same_recipient) ... ok
+test_simultaneous (edf.test_server.TestDining.test_simultaneous) ... ok
+test_two_email_copies (edf.test_server.TestDining.test_two_email_copies) ... ok
+test_weekly_dates (edf.test_server.TestDining.test_weekly_dates) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 4.953s
+
+OK
